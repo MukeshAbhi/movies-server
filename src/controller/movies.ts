@@ -60,3 +60,9 @@ const getTrendingMovies = async (limit = 10) => {
 
   return trending;
 };
+
+
+export {
+  recordMovieSearch,
+  getTrendingMovies
+}
